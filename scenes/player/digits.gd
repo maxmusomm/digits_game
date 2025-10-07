@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+#Demo coment in script
 # === CONSTANTS ===
 const MAX_SPEED := 250.0           # Normal top speed
 const ACCELERATION := 800.0        # How fast player reaches target speed
