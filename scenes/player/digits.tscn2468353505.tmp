@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://c78aqf3a45u1"]
+
+[ext_resource type="Script" uid="uid://e3g8aubt4367" path="res://scenes/player/digits.gd" id="1_cwhvr"]
+[ext_resource type="Texture2D" uid="uid://d02y0a12ungfo" path="res://icon.svg" id="1_plbb5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cwhvr"]
+size = Vector2(14, 15)
+
+[node name="digits" type="CharacterBody2D"]
+script = ExtResource("1_cwhvr")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.109375, 0.117188)
+texture = ExtResource("1_plbb5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_cwhvr")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+offset = Vector2(146.68, -91.64)
+zoom = Vector2(1.87, 1.87)
